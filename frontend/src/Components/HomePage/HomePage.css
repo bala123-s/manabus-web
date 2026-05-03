@@ -1,0 +1,301 @@
+*{
+    margin: 0px;
+}
+.container {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1E293B 0%, #0F172A 60%);
+  color: #F8FAFC;
+   z-index: 100;
+   width: 100%;
+   padding-bottom: 100px
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.logo span {
+  color: #F97316;
+}
+
+.section-title span {
+    color: #F97316;
+}
+
+.signin-btn {
+  background: #F97316;
+  color: white;
+  padding: 6px 18px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+}
+
+.signin-btn:hover {
+  background: #EA580C;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(249,115,22,0.1);
+  border: 1px solid rgba(249,115,22,0.3);
+  color: #F97316;
+  padding: 4px 14px;
+  border-radius: 50px;
+  font-size: 12px;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.hero-title span {
+  color: #F97316;
+}
+
+.hero-desc {
+  color: #94A3B8;
+  margin-top: 10px;
+}
+
+/* SEARCH CARD */
+.search-card {
+  background: #1E293B;
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.tabs {
+  display: flex;
+  background: #0F172A;
+  padding: 4px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.tab {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  color: #94A3B8;
+  text-align: center;
+}
+
+.tab.active {
+  background: #F97316;
+  color: white;
+}
+
+.input {
+  padding: 12px;
+  border-radius: 10px;
+  background: #0F172A;
+  border: 1px solid rgba(255,255,255,0.08);
+  color: white;
+}
+
+.input:focus {
+  border-color: #F97316;
+  outline: none;
+}
+
+.search-btn {
+  width: 100%;
+  margin-top: 16px;
+  background: #F97316;
+  padding: 12px;
+  border-radius: 12px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.search-btn:hover {
+  background: #EA580C;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #1E293B;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 0;
+  z-index: 100;
+}
+
+.nav-item {
+  text-align: center;
+  color: #94A3B8;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.nav-item span {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.nav-item.active {
+  color: #F97316;
+}
+
+.inputs-grid{
+    display: flex;
+    flex-direction: column;
+}
+
+/* WHY SECTION */
+.why-section {
+  margin-top: 60px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.why-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.why-card {
+  flex: 1;
+  min-width: 250px;
+  background: #1E293B;
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+.why-card .icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.why-card h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.why-card p {
+  font-size: 13px;
+  color: #94A3B8;
+}
+
+
+/* ROUTES SECTION */
+.routes-section {
+  margin-top: 50px;
+}
+
+.routes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.routes-header h2 {
+  font-size: 22px;
+}
+
+.routes-header span {
+  color: #F97316;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* GRID */
+.routes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* CARD */
+.route-card {
+  background: #1E293B;
+  border-radius: 20px;
+  padding: 18px;
+  position: relative;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* HIGHLIGHT CARD */
+.route-card.highlight {
+  border: 1px solid #F97316;
+}
+
+/* BADGE */
+.badge {
+  display: inline-block;
+  background: rgba(249,115,22,0.15);
+  color: #F97316;
+  padding: 4px 10px;
+  border-radius: 50px;
+  font-size: 11px;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.route-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.route-time {
+  font-size: 12px;
+  color: #94A3B8;
+  margin-top: 6px;
+}
+
+.route-price {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  color: #F97316;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;   /* 🔥 main fix */
+  align-items: center;
+  gap: 40px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+  text-align: center;
+}
